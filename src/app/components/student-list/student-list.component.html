@@ -1,0 +1,13 @@
+<h2>Students</h2>
+<input [(ngModel)]="searchTerm" placeholder="Search by name, email or course">
+<p *ngIf="students.length === 0">No students found.</p>
+<table *ngIf="students.length > 0">
+  <tr><th>Name</th><th>Email</th><th>Course</th><th>Age</th><th>Action</th></tr>
+  <tr *ngFor="let s of students">
+    <td>{{ s.fullName }}</td>
+    <td>{{ s.email }}</td>
+    <td>{{ s.course }}</td>
+    <td>{{ s.age }}</td>
+    <td><button (click)="remove(s.id)">Delete</button></td>
+  </tr>
+</table>

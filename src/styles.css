@@ -1,1 +1,72 @@
 /* You can add global styles to this file, and also import other style files */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 16px;
+  min-height: 100vh;
+  box-sizing: border-box;
+  background: #fff8e7;
+  color: #1f2d1f;
+}
+
+nav a {
+  margin-right: 8px;
+  color: #1d4ed8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+}
+
+button {
+  padding: 8px 14px;
+  margin-right: 6px;
+  border: none;
+  border-radius: 4px;
+  background: #1d4ed8;
+  color: white;
+  cursor: pointer;
+}
+
+small { color: #c0262d; }
+
+app-student-list { display: block; overflow-x: auto; }
+
+table {
+  width: 100%;
+  margin-top: 12px;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  padding: 8px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+form, table {
+  background: #fff8e7;
+}
+
+form {
+  padding: 16px;
+  border-radius: 8px;
+}
+
+nav a { color: #2e6b3a; }
+
+button { background: #2e6b3a; }
+
+th {
+  background: #2e6b3a;
+  color: #fff8e7;
+}
